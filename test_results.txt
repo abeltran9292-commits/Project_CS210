@@ -1,0 +1,19 @@
+Pokémon Team and Battle Manager Test Results
+
+Command:
+make test
+
+Output:
+That Pokémon is already on the team.
+Pikachu removed.
+All tests passed.
+
+Tests covered:
+- Existing Pokémon lookup
+- Missing Pokémon lookup
+- Adding a Pokémon to the team
+- Preventing duplicate team members
+- Checking team membership
+- Removing a Pokémon from the team
+- Checking that the Pokémon was removed
+- Electric type advantage against Water

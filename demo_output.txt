@@ -1,0 +1,25 @@
+Pokémon Team and Battle Manager Demo
+
+Command:
+make demo
+
+Output:
+
+Your team (3):
+Charmander (Fire) HP=95 ATK=52 DEF=43
+Squirtle (Water) HP=100 ATK=48 DEF=65
+Pikachu (Electric) HP=100 ATK=55 DEF=40
+
+Search result: Pikachu (Electric) HP=100 ATK=55 DEF=40
+
+Battle: Pikachu vs Squirtle
+Round 1: Pikachu deals 35 damage to Squirtle.
+Round 2: Squirtle deals 28 damage to Pikachu.
+Round 3: Pikachu deals 35 damage to Squirtle.
+Result: Pikachu has the advantage
+
+Evolution tree:
+- Charmander
+  - Charmeleon
+    - Charizard
+Undo: Battle: Pikachu vs Squirtle
